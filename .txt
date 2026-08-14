@@ -1,0 +1,13 @@
+2. Clase básica — Estudiante
+Crea una clase Estudiante con atributos nombre y una lista de notas. Agrega un método agregar_nota(nota) y otro promedio() que calcule el promedio de las notas.
+
+3. Múltiples objetos — Biblioteca
+Crea una clase Libro con atributos titulo, autor y disponible (booleano). Luego crea una clase Biblioteca que tenga una lista de libros y métodos agregar_libro(libro), prestar_libro(titulo) y listar_disponibles().
+
+4. Herencia simple — Vehículos
+Crea una clase base Vehiculo con atributos marca, modelo y método describir(). Luego crea dos clases Auto y Motocicleta que hereden de Vehiculo, cada una agregando un atributo propio (por ejemplo, numero_puertas para Auto y tiene_baul para Motocicleta) y sobrescribiendo describir() usando super().
+
+5. Herencia — Animales
+Crea una clase base Animal con atributo nombre y método hacer_sonido() que imprima algo genérico como "Hace un sonido". Crea las clases Perro y Gato que hereden de Animal y sobrescriban hacer_sonido() con su propio sonido ("Guau" y "Miau").
+
+¿Quieres empezar por el primero y que te dé pistas paso a paso, o prefieres intentarlos todos y luego revisamos juntos?
